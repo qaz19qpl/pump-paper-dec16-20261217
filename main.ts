@@ -2,9 +2,9 @@
 //
 // Strategy, tuned on the kit's dev window with a local replay simulator and
 // checked with grade-local: buy young bonding curves that already show broad,
-// organic demand — real SOL reserve 10-35, at least 40 distinct buyers and 60
+// organic demand — real SOL reserve 10-40, at least 45 distinct buyers and 60
 // trades within ~1500 slots of creation, recent buy flow at least 2.2x sell
-// flow, and the creator accounting for at most 7% of all buy volume (dev-heavy
+// flow, and the creator accounting for at most 3% of all buy volume (dev-heavy
 // coins are usually bundles that dump). Stake is the per-order cap (1% of real
 // reserve); a winner may be added to twice as its reserve grows. Exits are a
 // +30% take-profit, -20% stop-loss, a soft time stop for flat positions and a
@@ -20,15 +20,15 @@ const SOL = Number(LAMPORTS_PER_SOL);
 
 // ---- entry filters ----------------------------------------------------------
 const MIN_RESERVE_SOL = 10;
-const MAX_RESERVE_SOL = 35;
+const MAX_RESERVE_SOL = 40;
 const MAX_AGE_SLOTS = 1500;
 const MIN_TRADES = 60;
-const MIN_BUYERS = 40;
+const MIN_BUYERS = 45;
 const FLOW_WINDOW_SLOTS = 400;
 const MIN_FLOW_BUY_SOL = 0.8;
 const MIN_FLOW_BUYS = 6;
 const MIN_FLOW_RATIO = 2.2;
-const MAX_CREATOR_SHARE = 0.07;
+const MAX_CREATOR_SHARE = 0.03;
 const MAX_STAKE_SOL = 0.45;
 const MIN_STAKE_SOL = 0.02;
 const BUY_SLIPPAGE_BPS = 1200;
